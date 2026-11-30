@@ -1,12 +1,12 @@
 {
-  "version": "2026-11-29",
-  "built_at": "2026-11-29T14:21:55.108Z",
+  "version": "2026-11-30",
+  "built_at": "2026-11-30T17:04:46.128Z",
   "counts": {
-    "disposable": 109840,
-    "free_providers": 3925,
+    "disposable": 109551,
+    "free_providers": 4177,
     "roles": 1018,
     "allowlist_removed": 86,
-    "free_overlap_removed": 31170
+    "free_overlap_removed": 30873
   },
   "sources": [
     {
@@ -16,7 +16,7 @@
       "license": "CC0-1.0",
       "repo": "https://github.com/disposable-email-domains/disposable-email-domains",
       "status": "ok",
-      "count": 10455,
+      "count": 10487,
       "skipped": 0
     },
     {
@@ -36,7 +36,7 @@
       "license": "MIT",
       "repo": "https://github.com/disposable/disposable",
       "status": "ok",
-      "count": 109326,
+      "count": 109362,
       "skipped": 29
     },
     {
@@ -46,7 +46,7 @@
       "license": "MIT",
       "repo": "https://github.com/groundcat/disposable-email-domain-list",
       "status": "ok",
-      "count": 22847,
+      "count": 23129,
       "skipped": 2
     },
     {
@@ -86,7 +86,7 @@
       "license": "BSD-3-Clause",
       "repo": "https://github.com/7c/fakefilter",
       "status": "ok",
-      "count": 10669,
+      "count": 10658,
       "skipped": 0
     },
     {
@@ -106,7 +106,7 @@
       "license": "MIT",
       "repo": "https://github.com/Kikobeats/free-email-domains",
       "status": "ok",
-      "count": 35095,
+      "count": 35050,
       "skipped": 2
     },
     {
