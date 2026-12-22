@@ -281,6 +281,14 @@ describe('remote MCP server (/mcp)', () => {
     expect(body.result.tools[0].inputSchema.required).toEqual(['email'])
   })
 
+  it('gives every tool a title and marks it read-only', async () => {
+    const body = await (await rpc({ jsonrpc: '2.0', id: 2, method: 'tools/list' })).json()
+    for (const tool of body.result.tools) {
+      expect(tool.title).toBeTruthy()
+      expect(tool.annotations.readOnlyHint).toBe(true)
+    }
+  })
+
   it('calls check_email and returns the check as tool text', async () => {
     const body = await (await rpc({
       jsonrpc: '2.0', id: 3, method: 'tools/call',

@@ -15,6 +15,8 @@ const DEFAULT_PROTOCOL = '2025-06-18'
 const TOOLS = [
   {
     name: 'check_email',
+    title: 'Check email address',
+    annotations: { title: 'Check email address', readOnlyHint: true },
     description:
       'Check an email address: syntax, disposable/burner domain, role account, free provider, typo suggestion, MX records. Returns result (deliverable|undeliverable|risky|unknown), reason, score 0-100, and per-signal booleans.',
     inputSchema: {
@@ -28,6 +30,8 @@ const TOOLS = [
   },
   {
     name: 'check_domain',
+    title: 'Check email domain',
+    annotations: { title: 'Check email domain', readOnlyHint: true },
     description:
       'Check a domain: disposable/burner list membership, free-provider status, typo suggestion, MX records.',
     inputSchema: {
