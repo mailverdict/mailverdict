@@ -1,12 +1,12 @@
 {
-  "version": "2026-12-25",
-  "built_at": "2026-12-25T12:21:40.015Z",
+  "version": "2026-12-26",
+  "built_at": "2026-12-26T11:46:16.066Z",
   "counts": {
-    "disposable": 112129,
-    "free_providers": 3975,
+    "disposable": 112983,
+    "free_providers": 3976,
     "roles": 1018,
-    "allowlist_removed": 78,
-    "free_overlap_removed": 29600
+    "allowlist_removed": 86,
+    "free_overlap_removed": 29578
   },
   "sources": [
     {
@@ -15,10 +15,9 @@
       "url": "https://raw.githubusercontent.com/disposable-email-domains/disposable-email-domains/main/disposable_email_blocklist.conf",
       "license": "CC0-1.0",
       "repo": "https://github.com/disposable-email-domains/disposable-email-domains",
-      "status": "failed",
-      "count": 0,
-      "skipped": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "count": 12730,
+      "skipped": 0
     },
     {
       "name": "disposable-email-domains/allowlist (pinned)",
@@ -26,10 +25,9 @@
       "url": "https://raw.githubusercontent.com/disposable-email-domains/disposable-email-domains/02e480c6f933b8e5e0bc9695171f28cf3f7dbf50/allowlist.conf",
       "license": "CC0-1.0",
       "repo": "https://github.com/disposable-email-domains/disposable-email-domains",
-      "status": "failed",
-      "count": 0,
-      "skipped": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "count": 189,
+      "skipped": 0
     },
     {
       "name": "disposable/disposable-email-domains",
@@ -38,7 +36,7 @@
       "license": "MIT",
       "repo": "https://github.com/disposable/disposable",
       "status": "ok",
-      "count": 111713,
+      "count": 112551,
       "skipped": 32
     },
     {
@@ -68,7 +66,7 @@
       "license": "MIT",
       "repo": "https://github.com/FGRibreau/mailchecker",
       "status": "ok",
-      "count": 57705,
+      "count": 57702,
       "skipped": 0
     },
     {
@@ -87,10 +85,9 @@
       "url": "https://raw.githubusercontent.com/7c/fakefilter/main/txt/data.txt",
       "license": "BSD-3-Clause",
       "repo": "https://github.com/7c/fakefilter",
-      "status": "failed",
-      "count": 0,
-      "skipped": 0,
-      "error": "HTTP 503"
+      "status": "ok",
+      "count": 10597,
+      "skipped": 0
     },
     {
       "name": "unkn0w/disposable-email-domain-list",
@@ -99,7 +96,7 @@
       "license": "MIT",
       "repo": "https://github.com/unkn0w/disposable-email-domain-list",
       "status": "ok",
-      "count": 3616,
+      "count": 3615,
       "skipped": 0
     },
     {
@@ -109,7 +106,7 @@
       "license": "MIT",
       "repo": "https://github.com/Kikobeats/free-email-domains",
       "status": "ok",
-      "count": 33575,
+      "count": 33554,
       "skipped": 2
     },
     {
