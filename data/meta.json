@@ -1,12 +1,12 @@
 {
-  "version": "2026-12-26",
-  "built_at": "2026-12-26T11:46:16.066Z",
+  "version": "2026-12-27",
+  "built_at": "2026-12-27T11:53:25.109Z",
   "counts": {
-    "disposable": 112983,
-    "free_providers": 3976,
+    "disposable": 113236,
+    "free_providers": 3979,
     "roles": 1018,
     "allowlist_removed": 86,
-    "free_overlap_removed": 29578
+    "free_overlap_removed": 29575
   },
   "sources": [
     {
@@ -36,7 +36,7 @@
       "license": "MIT",
       "repo": "https://github.com/disposable/disposable",
       "status": "ok",
-      "count": 112551,
+      "count": 112793,
       "skipped": 32
     },
     {
@@ -86,7 +86,7 @@
       "license": "BSD-3-Clause",
       "repo": "https://github.com/7c/fakefilter",
       "status": "ok",
-      "count": 10597,
+      "count": 10595,
       "skipped": 0
     },
     {
