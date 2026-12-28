@@ -1,12 +1,12 @@
 {
-  "version": "2026-12-27",
-  "built_at": "2026-12-27T11:53:25.109Z",
+  "version": "2026-12-28",
+  "built_at": "2026-12-28T14:31:15.303Z",
   "counts": {
-    "disposable": 113236,
-    "free_providers": 3979,
+    "disposable": 112988,
+    "free_providers": 4204,
     "roles": 1018,
     "allowlist_removed": 86,
-    "free_overlap_removed": 29575
+    "free_overlap_removed": 29368
   },
   "sources": [
     {
@@ -36,7 +36,7 @@
       "license": "MIT",
       "repo": "https://github.com/disposable/disposable",
       "status": "ok",
-      "count": 112793,
+      "count": 112854,
       "skipped": 32
     },
     {
@@ -46,7 +46,7 @@
       "license": "MIT",
       "repo": "https://github.com/groundcat/disposable-email-domain-list",
       "status": "ok",
-      "count": 20533,
+      "count": 21864,
       "skipped": 2
     },
     {
@@ -86,7 +86,7 @@
       "license": "BSD-3-Clause",
       "repo": "https://github.com/7c/fakefilter",
       "status": "ok",
-      "count": 10595,
+      "count": 10591,
       "skipped": 0
     },
     {
@@ -106,7 +106,7 @@
       "license": "MIT",
       "repo": "https://github.com/Kikobeats/free-email-domains",
       "status": "ok",
-      "count": 33554,
+      "count": 33572,
       "skipped": 2
     },
     {
