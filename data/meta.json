@@ -1,12 +1,12 @@
 {
-  "version": "2027-01-01",
-  "built_at": "2027-01-01T13:46:15.954Z",
+  "version": "2027-01-02",
+  "built_at": "2027-01-02T12:22:46.127Z",
   "counts": {
-    "disposable": 113832,
-    "free_providers": 4019,
+    "disposable": 113835,
+    "free_providers": 4025,
     "roles": 1018,
     "allowlist_removed": 85,
-    "free_overlap_removed": 30343
+    "free_overlap_removed": 30342
   },
   "sources": [
     {
@@ -106,7 +106,7 @@
       "license": "MIT",
       "repo": "https://github.com/Kikobeats/free-email-domains",
       "status": "ok",
-      "count": 34362,
+      "count": 34367,
       "skipped": 2
     },
     {
